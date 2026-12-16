@@ -503,3 +503,10 @@ a.contact-card:hover .contact-value { color: var(--accent-strong); }
   .bar-fill, .langbar span { forced-color-adjust: none; }
   .hero-title em { color: CanvasText; background: none; }
 }
+
+/* project screenshots inside index rows */
+.shots { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; margin-top: 16px; max-width: 640px; }
+.shots a { display: block; border: 1px solid var(--line-strong); border-radius: 4px; overflow: hidden; transition: border-color 0.2s, transform 0.2s var(--ease); }
+.shots a:hover { border-color: var(--accent); transform: translateY(-2px); }
+.shots img { width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; }
+@media (max-width: 520px) { .shots { grid-template-columns: 1fr; } }
