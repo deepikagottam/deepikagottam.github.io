@@ -1,417 +1,687 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Deepika Gottam | Portfolio</title>
-    <meta name="description" content="Deepika Gottam: Information Systems student at Binghamton University building data, machine learning and AI projects, from cost-aware LLM routing to safety-aware route planning." />
-    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="style.css" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Deepika Gottam — AI / ML Engineer</title>
+  <meta name="description" content="Deepika Gottam is an AI and machine learning engineer (M.S. Information Systems, Data Science, Binghamton University) building LLM systems, geospatial ML and research pipelines that are measured against honest baselines.">
+  <meta name="author" content="Deepika Gottam">
+  <meta name="theme-color" content="#07080c">
+  <link rel="canonical" href="https://deepikagottam.github.io/dp-portfolio-test/">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Deepika Gottam — AI / ML Engineer">
+  <meta property="og:description" content="Building intelligent systems. Cost-aware LLM routing, safety-aware route planning, research-grade document extraction and more.">
+  <meta property="og:url" content="https://deepikagottam.github.io/dp-portfolio-test/">
+  <meta name="twitter:card" content="summary">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/main.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Deepika Gottam",
+    "url": "https://deepikagottam.github.io/dp-portfolio-test/",
+    "email": "mailto:dgottam@binghamton.edu",
+    "jobTitle": "AI Research Assistant",
+    "alumniOf": "Binghamton University, State University of New York",
+    "knowsAbout": ["Machine Learning", "Large Language Models", "Retrieval-Augmented Generation", "Reinforcement Learning", "Computer Vision", "Python"],
+    "sameAs": ["https://github.com/deepikagottam", "https://linkedin.com/in/deepika-gottam"]
+  }
+  </script>
+  <script type="module" src="js/main.js"></script>
 </head>
 <body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="scroll-progress" aria-hidden="true"></div>
 
-    <div class="blob-cont">
-        <div class="blob blob-1"></div>
-        <div class="blob blob-2"></div>
-        <div class="blob blob-3"></div>
-    </div>
-
-    <nav class="navbar">
-        <div class="logo">DG.</div>
-        <div class="nav-links">
-            <a href="#about">About</a>
-            <a href="#education">Education</a>
-            <a href="#experience">Experience</a>
-            <a href="#projects">Projects</a>
-            <a href="#certifications">Certifications</a>
-            <a href="#leadership">Leadership</a>
-            <a href="#contact">Contact</a>
-        </div>
+  <header class="site-header">
+    <nav class="nav" aria-label="Primary">
+      <a class="brand" href="#top" aria-label="Deepika Gottam, back to top">
+        <span class="brand-mark" aria-hidden="true">dg</span>
+        <span class="brand-name">deepika<span class="dim">.gottam</span></span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links">
+        <span class="sr-only">Menu</span>
+        <span class="nav-toggle-bars" aria-hidden="true"></span>
+      </button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#arsenal">Stack</a></li>
+        <li><a href="#work">Work</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#lab">Lab</a></li>
+        <li><a href="#contact" class="nav-cta">Contact</a></li>
+      </ul>
     </nav>
+  </header>
 
-    <header class="hero-section">
-        <div class="hero-content">
-            <span class="eyebrow">Information Systems · Data &amp; AI</span>
-            <h1>Deepika Gottam</h1>
-            <p class="hero-sub">Transforming raw data into bold, intuitive systems that people trust.</p>
-            <div class="hero-cta">
-                <a href="#projects" class="btn btn-primary">View My Work</a>
-                <a href="https://github.com/deepikagottam" target="_blank" rel="noopener" class="btn btn-outline">GitHub</a>
-            </div>
-        </div>
-        
-        <div class="scroll-down">
-            <span>Scroll for more</span>
-            <div class="arrow">↓</div>
-        </div>
-    </header>
+  <main id="main">
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <canvas class="hero-canvas" aria-hidden="true"></canvas>
+      <div class="hero-grid" aria-hidden="true"></div>
 
-    <div class="wave-container">
-        <svg viewBox="0 0 1440 320" preserveAspectRatio="none">
-            <path fill="#ffffff" fill-opacity="0.95" d="M0,96L48,112C96,128,192,160,288,160C384,160,480,128,576,112C672,96,768,96,864,112C960,128,1056,160,1152,160C1248,160,1344,128,1392,112L1440,96L1440,320L1392,320C1344,320,1248,320,1152,320C1056,320,960,320,864,320C768,320,672,320,576,320C480,320,384,320,288,320C192,320,96,320,48,320L0,320Z"></path>
-        </svg>
-    </div>
-
-    <section id="about" class="section white-bg">
-        <div class="container reveal">
-            <h2 class="section-title">About Me</h2>
-            <div class="big-text">
-                <p>
-                    I am a graduate student at <span class="highlight">Binghamton University</span> blending analytics, machine learning, and product thinking. 
-                    I don't just write code; I build narratives.
-                </p>
-                <p>
-                    With a background spanning from Bangalore to New York, I specialize in turning fragmented datasets into clear, actionable insights. 
-                    My recent work ranges from a <span class="highlight">cost-aware LLM router</span> that cuts a simulated GPT-4 bill by more than half,
-                    to a <span class="highlight">safety-aware walking route planner</span> for Manhattan built on NYC open data, to real-time network anomaly detection with Snort and unsupervised ML.
-                    As an AI Research Assistant at Binghamton, I build document-extraction pipelines over hundreds of municipal ethics codes for a public administration study.
-                    I care about measuring honestly: beating real baselines, avoiding leakage, and saying where a model breaks.
-                </p>
-            </div>
+      <div class="hero-inner wrap">
+        <div class="hero-headline">
+          <p class="kicker"><span class="kicker-dot" aria-hidden="true"></span>AI / ML Engineer · Applied AI · LLM Systems</p>
+          <h1 id="hero-title" class="hero-title">
+            <span class="line">Building <em>Intelligent Systems.</em></span>
+            <span class="line">Engineering What Comes Next.</span>
+          </h1>
         </div>
+        <div class="hero-copy">
+          <p class="hero-lede">
+            I'm <strong>Deepika Gottam</strong>. I design and ship machine learning systems, from cost-aware LLM routing
+            to geospatial risk models and research-grade document pipelines, and I measure every one against an honest baseline.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#work">Explore My Work <span aria-hidden="true">→</span></a>
+            <a class="btn btn-ghost" href="assets/resume/Deepika_Gottam_Resume.pdf" data-resume hidden download>Download Resume <span aria-hidden="true">↓</span></a>
+          </div>
+          <ul class="hero-social">
+            <li><a href="https://github.com/deepikagottam" target="_blank" rel="noopener"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 .5a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2.1c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1.1-.8.1-.7.1-.7 1.2.1 1.9 1.2 1.9 1.2 1.1 1.9 2.9 1.3 3.6 1 .1-.8.4-1.3.8-1.6-2.7-.3-5.5-1.3-5.5-5.9 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17.3 4.5 18.3 4.8 18.3 4.8c.7 1.7.2 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .5Z"/></svg>GitHub</a></li>
+            <li><a href="https://linkedin.com/in/deepika-gottam" target="_blank" rel="noopener"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M20.4 20.5h-3.6v-5.6c0-1.3 0-3-1.8-3s-2.1 1.4-2.1 2.9v5.7H9.3V9h3.4v1.6c.5-.9 1.6-1.8 3.4-1.8 3.6 0 4.3 2.4 4.3 5.5v6.2ZM5.3 7.4a2.1 2.1 0 1 1 0-4.2 2.1 2.1 0 0 1 0 4.2Zm1.8 13.1H3.5V9h3.6v11.5ZM22.2 0H1.8C.8 0 0 .8 0 1.7v20.6c0 .9.8 1.7 1.8 1.7h20.4c1 0 1.8-.8 1.8-1.7V1.7C24 .8 23.2 0 22.2 0Z"/></svg>LinkedIn</a></li>
+            <li><a href="mailto:dgottam@binghamton.edu"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M2 5.5A1.5 1.5 0 0 1 3.5 4h17A1.5 1.5 0 0 1 22 5.5v13a1.5 1.5 0 0 1-1.5 1.5h-17A1.5 1.5 0 0 1 2 18.5v-13Zm2 .9v11.6h16V6.4l-8 5.6-8-5.6Zm1.8-.4L12 10.3 18.2 6H5.8Z"/></svg>Email</a></li>
+          </ul>
+        </div>
+
+        <section class="terminal" aria-label="Interactive terminal">
+          <div class="terminal-bar">
+            <span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>
+            <span class="terminal-title">deepika@lab: ~</span>
+            <span class="terminal-hint">type <kbd>help</kbd></span>
+          </div>
+          <div class="terminal-body" tabindex="-1">
+            <div class="terminal-output" aria-live="polite"></div>
+            <form class="terminal-form" autocomplete="off">
+              <label class="terminal-prompt" for="terminal-input"><span class="t-user">deepika@lab</span><span class="t-dim">:</span><span class="t-path">~</span><span class="t-dim">$</span></label>
+              <input id="terminal-input" class="terminal-input" type="text" spellcheck="false" autocapitalize="off" aria-label="Terminal command">
+              <button type="submit" class="sr-only">Run command</button>
+            </form>
+          </div>
+          <div class="terminal-chips" role="group" aria-label="Quick commands">
+            <button type="button" data-cmd="whoami">whoami</button>
+            <button type="button" data-cmd="skills">skills</button>
+            <button type="button" data-cmd="projects">projects</button>
+            <button type="button" data-cmd="contact">contact</button>
+          </div>
+        </section>
+      </div>
+
+      <div class="wrap">
+        <dl class="signal-strip">
+          <div><dt>53.7%</dt><dd>of an LLM bill saved at 95% quality, vs 15.3% for random routing</dd></div>
+          <div><dt>8.8×</dt><dd>random at flagging where future incidents occur (SafeWalk Manhattan)</dd></div>
+          <div><dt>655</dt><dd>municipal ethics codes parsed by my extraction pipeline</dd></div>
+          <div><dt>AWS</dt><dd>Certified Solutions Architect – Associate</dd></div>
+        </dl>
+      </div>
     </section>
 
-    <div class="wave-container">
-        <svg viewBox="0 0 1440 320" preserveAspectRatio="none">
-            <path fill="#f8fafc" fill-opacity="1" d="M0,224L48,213.3C96,203,192,181,288,181.3C384,181,480,203,576,224C672,245,768,267,864,261.3C960,256,1056,224,1152,197.3C1248,171,1344,149,1392,138.7L1440,128L1440,320L1392,320C1344,320,1248,320,1152,320C1056,320,960,320,864,320C768,320,672,320,576,320C480,320,384,320,288,320C192,320,96,320,48,320L0,320Z"></path>
-        </svg>
-    </div>
+    <!-- ============ ABOUT ============ -->
+    <section class="section" id="about" aria-labelledby="about-title">
+      <div class="wrap">
+        <header class="section-head reveal">
+          <p class="section-index">01 — About</p>
+          <h2 id="about-title" class="section-title">I build ML systems <em>and</em> the software that makes them usable.</h2>
+        </header>
 
-    <section id="education" class="section gray-bg">
-        <div class="container reveal">
-            <h2 class="section-title">Education</h2>
-            <div class="timeline">
-                <div class="timeline-item">
-                    <div class="timeline-date">Aug 2024 – Dec 2026</div>
-                    <div class="timeline-content">
-                        <h3>Binghamton University, State University of New York</h3>
-                        <h4>Master of Science in Information Systems, Data Science Track</h4>
-                        <p class="degree-meta">Binghamton, NY · Thomas J. Watson College of Engineering</p>
-                        <p class="coursework"><strong>Focus:</strong> Data Analytics, Project Management, Data Mining, AI-Driven Decision Support, Security.</p>
-                    </div>
-                </div>
-                <div class="timeline-item">
-                    <div class="timeline-date">Aug 2024</div>
-                    <div class="timeline-content">
-                        <h3>Vellore Institute of Technology (VIT)</h3>
-                        <h4>Postgraduate Program in Data Science</h4>
-                        <p class="degree-meta">Bangalore, India · <strong>CGPA: 3.36/4.00</strong></p>
-                        <p class="coursework"><strong>Focus:</strong> Machine Learning, Data Visualization, Big Data, Deep Learning, AI Fundamentals.</p>
-                    </div>
-                </div>
-                <div class="timeline-item">
-                    <div class="timeline-date">2020 – 2023</div>
-                    <div class="timeline-content">
-                        <h3>Bangalore North University</h3>
-                        <h4>Bachelor of Computer Applications (BCA)</h4>
-                        <p class="degree-meta">Bangalore, India · <strong>CGPA: 7.29/10.0</strong></p>
-                        <p class="coursework"><strong>Focus:</strong> Data Structures, DBMS, Software Engineering, Web Programming.</p>
-                    </div>
-                </div>
-            </div>
+        <div class="about-grid">
+          <div class="about-copy reveal">
+            <p>
+              I'm finishing an M.S. in Information Systems on the Data Science track at Binghamton University, where I also work as an
+              AI Research Assistant building a document-extraction pipeline over 655 municipal ethics codes for a public-administration study.
+            </p>
+            <p>
+              My projects span LLM cost optimization, geospatial risk modeling, network intrusion detection, reinforcement learning,
+              computer vision and applied cryptography. They share one working method: frame the decision a system has to make,
+              beat the honest baseline rather than a straw man, guard against leakage, and say plainly where the system breaks.
+            </p>
+            <p>
+              I'm most interested in the engineering layer around modern AI: retrieval, routing, evaluation and agentic workflows,
+              the parts that decide whether a model becomes a product.
+            </p>
+          </div>
+
+          <aside class="about-side reveal" aria-label="Working principles">
+            <ol class="principles">
+              <li>
+                <h3>Beat the honest baseline</h3>
+                <p>My LLM router is judged against random routing at the same traffic rate, not against "send everything to GPT-4".</p>
+              </li>
+              <li>
+                <h3>Assume the pipeline is wrong until verified</h3>
+                <p>Hand-verifying 169 municipalities exposed a variable undercounting by 47 percentage points. It's now fixed and pinned by regression tests.</p>
+              </li>
+              <li>
+                <h3>Ship the limitation with the result</h3>
+                <p>The router reports its 9.5% result on unseen task types; SafeWalk compares routes and never labels a neighborhood.</p>
+              </li>
+            </ol>
+            <dl class="facts">
+              <div><dt>Based in</dt><dd>Binghamton, NY</dd></div>
+              <div><dt>Degree</dt><dd>M.S. Information Systems (Data Science), Dec 2026</dd></div>
+              <div><dt>Targeting</dt><dd>AI · ML · GenAI · Applied AI · Software Engineering</dd></div>
+            </dl>
+          </aside>
         </div>
+      </div>
     </section>
 
-    <div class="wave-container flip">
-        <svg viewBox="0 0 1440 320" preserveAspectRatio="none">
-            <path fill="#ffffff" fill-opacity="1" d="M0,224L48,213.3C96,203,192,181,288,181.3C384,181,480,203,576,224C672,245,768,267,864,261.3C960,256,1056,224,1152,197.3C1248,171,1344,149,1392,138.7L1440,128L1440,0L1392,0C1344,0,1248,0,1152,0C1056,0,960,0,864,0C768,0,672,0,576,0C480,0,384,0,288,0C192,0,96,0,48,0L0,0Z"></path>
-        </svg>
-    </div>
+    <!-- ============ ARSENAL ============ -->
+    <section class="section section-alt" id="arsenal" aria-labelledby="arsenal-title">
+      <div class="wrap">
+        <header class="section-head reveal">
+          <p class="section-index">02 — Technical Arsenal</p>
+          <h2 id="arsenal-title" class="section-title">Tools, traced to <em>where I used them.</em></h2>
+          <p class="section-sub">Select any technology to inspect the work behind it. A marker <span class="has-evidence-key" aria-hidden="true"></span> means it appears in a project or role on this page.</p>
+        </header>
 
-    <section id="experience" class="section white-bg">
-        <div class="container reveal">
-            <h2 class="section-title">Experience</h2>
-            <div class="experience-stack">
-                <div class="experience-card">
-                    <div class="exp-header">
-                        <div>
-                            <h3>Binghamton University, State University of New York</h3>
-                            <span class="role">AI Research Assistant</span>
-                        </div>
-                        <span class="date">Sep 2026 – Present | Binghamton, NY</span>
-                    </div>
-                    <p class="exp-summary">Research assistant on a study of municipal ethics regulation across New York local governments, supporting a manuscript under preparation for <em>Public Administration Review</em>.</p>
-                    <ul class="exp-list">
-                        <li>Built a Python pipeline that extracts 21 policy provisions from 655 municipal ethics codes in PDF form, using pdfplumber for text extraction and pattern matching for provision detection, with geographic identifiers preserved so outputs merge directly with state fiscal and spatial datasets.</li>
-                        <li>Designed the coding framework from primary legal sources (New York General Municipal Law Article 18 and the state Model Code of Ethics), classifying each provision as statutorily mandated or locally discretionary so that variation in municipal choice could be separated from baseline compliance.</li>
-                        <li>Validated extraction accuracy against source documents and found one variable undercounting by 47 percentage points because municipalities used different statutory language for the same requirement; corrected it and built a regression test suite from hand-verified cases to prevent recurrence.</li>
-                        <li>Hand-verified a 169-municipality sample to establish a measured error rate, identifying false positives where dollar figures belonged to reporting thresholds, exemptions or penalties rather than the provision being measured.</li>
-                        <li>Extracted stated gift-acceptance limits across the corpus and found that while most municipalities adopt the state's threshold, a substantial minority set stricter limits: a previously undocumented variation that is now the basis of a planned second paper.</li>
-                    </ul>
-                    <div class="tags exp-tags">
-                        <span>Python</span><span>pandas</span><span>pdfplumber</span><span>regex</span><span>Google Cloud Vertex AI</span>
-                    </div>
-                </div>
-
-                <div class="experience-card">
-                    <div class="exp-header">
-                        <div>
-                            <h3>Boundless Impact Research &amp; Analytics</h3>
-                            <span class="role">Research Intern</span>
-                        </div>
-                        <span class="date">Sep 2025 – Dec 2025 | Remote</span>
-                    </div>
-                    <p class="exp-summary">Researched the life-cycle environmental impacts of conventional protein production compared with plant-based meat alternatives.</p>
-                    <ul class="exp-list">
-                        <li>Screened and synthesized 1,000+ research sources, using Excel, Python and R to organize and analyze findings.</li>
-                        <li>Compared protein sources across five LCA indicators: greenhouse gas emissions, land use, water use, energy consumption and waste.</li>
-                        <li>Evaluated data quality and reconciled conflicting evidence across studies.</li>
-                        <li>Translated complex findings into concise research summaries supporting the firm's comparative analysis.</li>
-                    </ul>
-                    <div class="tags exp-tags">
-                        <span>Excel</span><span>Python</span><span>R</span><span>Life-Cycle Assessment</span>
-                    </div>
-                </div>
-            </div>
+        <div class="arsenal reveal">
+          <div class="arsenal-modules" data-arsenal></div>
+          <aside class="inspector" aria-label="Skill inspector" aria-live="polite">
+            <div class="inspector-bar"><span class="dots" aria-hidden="true"><i></i><i></i><i></i></span><span>inspector</span></div>
+            <div class="inspector-body" data-inspector></div>
+          </aside>
         </div>
-
-        <div id="certifications" class="container reveal certs-block">
-            <h2 class="section-title">Certifications</h2>
-            <div class="certs-grid">
-                <div class="cert-card">
-                    <div class="cert-badge cert-aws">AWS</div>
-                    <div class="cert-body">
-                        <h3>AWS Certified Solutions Architect – Associate</h3>
-                        <span class="cert-issuer">Amazon Web Services</span>
-                        <p class="cert-meta">Issued Apr 2026 · Expires Apr 2029</p>
-                        <p class="cert-meta cert-id">Validation no. 5f2bf08fb1fd4b9b9a45df0e9ea7997c</p>
-                        <div class="p-links">
-                            <a href="assets/certificates/aws-solutions-architect-associate.pdf" target="_blank" rel="noopener">View certificate →</a>
-                            <a href="https://aws.amazon.com/verification" target="_blank" rel="noopener">Verify →</a>
-                        </div>
-                    </div>
-                </div>
-                <div class="cert-card">
-                    <div class="cert-badge cert-bu">ML</div>
-                    <div class="cert-body">
-                        <h3>Advanced Machine Learning</h3>
-                        <span class="cert-issuer">Binghamton University (SUNY) · Watson College of Engineering and Applied Science</span>
-                        <p class="cert-meta">Issued Apr 2026 · Watson Continuing Professional Education</p>
-                        <div class="p-links">
-                            <a href="assets/certificates/binghamton-advanced-machine-learning.pdf" target="_blank" rel="noopener">View certificate →</a>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
+      </div>
     </section>
 
-    <div class="wave-container">
-        <svg viewBox="0 0 1440 320" preserveAspectRatio="none">
-            <path fill="#f8fafc" fill-opacity="1" d="M0,128L48,144C96,160,192,192,288,197.3C384,203,480,181,576,181.3C672,181,768,203,864,224C960,245,1056,267,1152,261.3C1248,256,1344,224,1392,208L1440,192L1440,320L1392,320C1344,320,1248,320,1152,320C1056,320,960,320,864,320C768,320,672,320,576,320C480,320,384,320,288,320C192,320,96,320,48,320L0,320Z"></path>
-        </svg>
-    </div>
+    <!-- ============ WORK ============ -->
+    <section class="section" id="work" aria-labelledby="work-title">
+      <div class="wrap">
+        <header class="section-head reveal">
+          <p class="section-index">03 — Selected Work</p>
+          <h2 id="work-title" class="section-title">Engineering case studies, <em>with the numbers that survived evaluation.</em></h2>
+        </header>
 
-    <section id="skills" class="section gray-bg">
-        <div class="container reveal">
-            <h2 class="section-title">Technical Stack</h2>
-            <div class="skills-grid">
-                <div class="skill-category">
-                    <h3>Languages</h3>
-                    <div class="tags">
-                        <span>Python</span><span>R</span><span>TypeScript</span><span>Rust</span><span>Go</span><span>SQL</span>
-                    </div>
-                </div>
-                <div class="skill-category">
-                    <h3>Data &amp; Viz</h3>
-                    <div class="tags">
-                        <span>Power BI</span><span>Tableau</span><span>Pandas</span><span>NumPy</span><span>Matplotlib</span><span>Seaborn</span><span>Plotly</span>
-                    </div>
-                </div>
-                <div class="skill-category">
-                    <h3>Frameworks &amp; ML</h3>
-                    <div class="tags">
-                        <span>Scikit-learn</span><span>LightGBM</span><span>TensorFlow</span><span>PyTorch</span><span>Django</span><span>Flask</span><span>FastAPI</span><span>Streamlit</span><span>Gradio</span><span>Node.js</span>
-                    </div>
-                </div>
-                <div class="skill-category">
-                    <h3>Geospatial</h3>
-                    <div class="tags">
-                        <span>GeoPandas</span><span>OSMnx</span><span>NetworkX</span><span>Folium</span><span>NYC Open Data</span>
-                    </div>
-                </div>
-                <div class="skill-category">
-                    <h3>Tools &amp; DB</h3>
-                    <div class="tags">
-                        <span>AWS</span><span>Google Cloud Vertex AI</span><span>pdfplumber</span><span>Excel</span><span>Hadoop</span><span>Spark</span><span>MongoDB</span><span>PostgreSQL</span><span>RESTful APIs</span><span>JSON</span><span>Snort</span><span>Git</span>
-                    </div>
-                </div>
+        <!-- Case 01 -->
+        <article class="case reveal" id="case-router" aria-labelledby="case-router-title">
+          <div class="case-head">
+            <span class="case-no" aria-hidden="true">01</span>
+            <div>
+              <p class="case-kicker">LLM systems · FinOps · Machine learning</p>
+              <h3 id="case-router-title" class="case-title">Cost-Aware LLM Router</h3>
+              <p class="case-summary">Routes each LLM query to a cheap or an expensive model by predicted quality lost per dollar saved, then turns the result into a budget decision an AI platform team can sign off on.</p>
             </div>
+          </div>
+
+          <div class="case-body">
+            <div class="case-story">
+              <section>
+                <h4>Problem</h4>
+                <p>GPT-4 Turbo costs 24× more per query than Mixtral 8x7B. A team serving 10M queries a month pays about $393K a year to send everything to the expensive model, without knowing how much of that spend is wasted.</p>
+              </section>
+              <section>
+                <h4>Approach</h4>
+                <p>The obvious "will the cheap model cope?" classifier saved 16.1% against random routing's 15.3%. I diagnosed why: its confidence correlated −0.53 with dollars at stake, because long prompts are both expensive and hard. I reframed the objective to rank prompts by <strong>predicted quality loss ÷ predicted dollars saved</strong>.</p>
+              </section>
+              <section>
+                <h4>What I built</h4>
+                <ul class="ticks">
+                  <li>TF-IDF + 24 structural features, a quality-loss regressor and a savings regressor (R² 0.87, Spearman 0.93 on validation).</li>
+                  <li>A leakage guard: savings are predicted from the prompt, never read from the response, enforced by a test that corrupts every outcome column.</li>
+                  <li>Evaluation against oracle and matched-rate random baselines, an ablation, a sensitivity study across cheap models, and a Streamlit FinOps dashboard. 23 tests.</li>
+                </ul>
+              </section>
+              <p class="case-limit"><span>Limitation, stated up front:</span> on entirely unseen benchmarks the router saves 9.5%, just 0.1 points better than random. It's tuned to a specific traffic mix and must be retrained when the workload shifts.</p>
+            </div>
+
+            <div class="case-evidence">
+              <figure class="chart" aria-labelledby="chart-router-cap">
+                <figcaption id="chart-router-cap">Share of annual bill saved at a 95% quality floor</figcaption>
+                <ul class="bars" role="list">
+                  <li class="bar" tabindex="0" data-tip="Random routing at the same volume: 15.3% saved, 16% of traffic to the cheap model"><span class="bar-label">Random routing</span><span class="bar-track"><span class="bar-fill" style="--v:15.3"></span></span><span class="bar-val">15.3%</span></li>
+                  <li class="bar" tabindex="0" data-tip="Classifier (“will the cheap model cope?”): 16.1% saved, 32% of traffic to the cheap model"><span class="bar-label">Classifier</span><span class="bar-track"><span class="bar-fill" style="--v:16.1"></span></span><span class="bar-val">16.1%</span></li>
+                  <li class="bar is-key" tabindex="0" data-tip="Cost-aware router (loss per dollar saved): 53.7% saved, 31% of traffic to the cheap model"><span class="bar-label">Cost-aware (mine)</span><span class="bar-track"><span class="bar-fill" style="--v:53.7"></span></span><span class="bar-val">53.7%</span></li>
+                  <li class="bar is-ceiling" tabindex="0" data-tip="Oracle with perfect foresight: 84.3% saved. An upper bound, not achievable."><span class="bar-label">Oracle (ceiling)</span><span class="bar-track"><span class="bar-fill" style="--v:84.3"></span></span><span class="bar-val">84.3%</span></li>
+                </ul>
+                <p class="chart-note">36,481 RouterBench prompts; every one of 11 models has a recorded quality score and dollar cost.</p>
+              </figure>
+
+              <dl class="metrics">
+                <div><dt>$393K → $182K</dt><dd>annual spend at 10M queries/month, 95% quality floor</dd></div>
+                <div><dt>36,481</dt><dd>prompts evaluated against oracle and random baselines</dd></div>
+              </dl>
+            </div>
+          </div>
+
+          <ol class="flow">
+            <li><span>RouterBench</span>36k prompts × 11 models</li>
+            <li><span>Features</span>TF-IDF + 24 structural</li>
+            <li><span>Regressors</span>quality loss · dollars saved</li>
+            <li><span>Rank</span>loss ÷ $ saved, sweep threshold</li>
+            <li><span>Decide</span>cost/quality frontier · FinOps dashboard</li>
+          </ol>
+
+          <div class="case-foot">
+            <ul class="stack"><li>Python</li><li>scikit-learn</li><li>pandas</li><li>Streamlit</li><li>pytest</li></ul>
+            <a class="link-arrow" href="https://github.com/deepikagottam/cost-aware-llm-router" target="_blank" rel="noopener">Repository <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+
+        <!-- Case 02 -->
+        <article class="case reveal" id="case-safewalk" aria-labelledby="case-safewalk-title">
+          <div class="case-head">
+            <span class="case-no" aria-hidden="true">02</span>
+            <div>
+              <p class="case-kicker">Geospatial ML · Graph routing · Responsible AI</p>
+              <h3 id="case-safewalk-title" class="case-title">SafeWalk Manhattan</h3>
+              <p class="case-summary">A time-aware walking route planner that shows the fastest and the safest route side by side and explains the trade-off in plain language.</p>
+            </div>
+          </div>
+
+          <div class="case-body">
+            <div class="case-story">
+              <section>
+                <h4>Problem</h4>
+                <p>Map apps optimize for the shortest walk. People walking at night also care about recent incident reports, dark blocks and whether shops are open, and that risk changes with the time of day.</p>
+              </section>
+              <section>
+                <h4>Approach</h4>
+                <p>I modeled Manhattan's walkable network as a graph, scored every street segment by time slot, and routed with Dijkstra using an edge cost of <code>length × (1 + λ × risk)</code>, where λ is the user's safety slider (0–20).</p>
+              </section>
+              <section>
+                <h4>What I built</h4>
+                <ul class="ticks">
+                  <li>Spatial joins snapping NYPD complaints, 311 street-light outages and OpenStreetMap businesses to their nearest street segment.</li>
+                  <li>A Poisson LightGBM model predicting incidents per street in four time slots, trained on the oldest 75% of a year of reports and tested on the newest 25%, then rank-blended with a historical-hotspot baseline.</li>
+                  <li>A Gradio + Folium app with a time selector, a safety slider and explainable route comparisons.</li>
+                </ul>
+              </section>
+              <p class="case-limit"><span>Responsible design:</span> half the score comes from environmental factors to limit reporting bias. Results compare routes instead of rating neighborhoods, and the app never promises safety.</p>
+            </div>
+
+            <div class="case-evidence">
+              <figure class="chart" aria-labelledby="chart-safewalk-cap">
+                <figcaption id="chart-safewalk-cap">Share of future incidents captured in the 10% of street-time slots each method flags as riskiest</figcaption>
+                <ul class="bars" role="list">
+                  <li class="bar" tabindex="0" data-tip="Random guessing captures 10% by construction"><span class="bar-label">Random</span><span class="bar-track"><span class="bar-fill" style="--v:10"></span></span><span class="bar-val">10%</span></li>
+                  <li class="bar" tabindex="0" data-tip="LightGBM model alone: 79%"><span class="bar-label">LightGBM alone</span><span class="bar-track"><span class="bar-fill" style="--v:79"></span></span><span class="bar-val">79%</span></li>
+                  <li class="bar" tabindex="0" data-tip="Historical-hotspot baseline (past counts): 83%"><span class="bar-label">Hotspot baseline</span><span class="bar-track"><span class="bar-fill" style="--v:83"></span></span><span class="bar-val">83%</span></li>
+                  <li class="bar is-key" tabindex="0" data-tip="Rank-average ensemble: 88%, 8.8× random"><span class="bar-label">Ensemble (mine)</span><span class="bar-track"><span class="bar-fill" style="--v:88"></span></span><span class="bar-val">88%</span></li>
+                </ul>
+                <p class="chart-note">Time-based held-out test set; one run on NYC data downloaded in October 2026.</p>
+              </figure>
+
+              <dl class="metrics">
+                <div><dt>8.8×</dt><dd>random, beating both the model and the baseline alone</dd></div>
+                <div><dt>4</dt><dd>time-of-day slots, each with its own risk scores</dd></div>
+              </dl>
+            </div>
+          </div>
+
+          <ol class="flow">
+            <li><span>Ingest</span>NYPD · 311 · OpenStreetMap</li>
+            <li><span>Graph</span>OSMnx walk network</li>
+            <li><span>Join</span>events → nearest segment</li>
+            <li><span>Model</span>LightGBM (Poisson) + hotspot blend</li>
+            <li><span>Route</span>Dijkstra · Gradio + Folium</li>
+          </ol>
+
+          <div class="case-foot">
+            <ul class="stack"><li>Python</li><li>LightGBM</li><li>GeoPandas</li><li>OSMnx</li><li>NetworkX</li><li>Folium</li><li>Gradio</li></ul>
+            <a class="link-arrow" href="https://github.com/deepikagottam/safewalk-manhattan" target="_blank" rel="noopener">Repository <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+
+        <!-- Case 03 -->
+        <article class="case reveal" id="case-ethics" aria-labelledby="case-ethics-title">
+          <div class="case-head">
+            <span class="case-no" aria-hidden="true">03</span>
+            <div>
+              <p class="case-kicker">Research engineering · Document AI · Binghamton University</p>
+              <h3 id="case-ethics-title" class="case-title">Municipal Ethics Code Extraction Pipeline</h3>
+              <p class="case-summary">A Python pipeline that turns hundreds of legal PDFs into an analysis-ready dataset for a study of ethics regulation across New York local governments, supporting a manuscript in preparation for <em>Public Administration Review</em>.</p>
+            </div>
+          </div>
+
+          <div class="case-body">
+            <div class="case-story">
+              <section>
+                <h4>Problem</h4>
+                <p>Ethics rules for New York municipalities live in 655 separate PDF codes with inconsistent statutory wording. Researchers need to know which provisions each municipality adopted and which are simply required by state law.</p>
+              </section>
+              <section>
+                <h4>Approach</h4>
+                <p>I designed the coding framework from primary legal sources, New York General Municipal Law Article 18 and the state Model Code of Ethics, classifying each provision as statutorily mandated or locally discretionary. That separates genuine municipal choice from baseline compliance.</p>
+              </section>
+              <section>
+                <h4>What I built</h4>
+                <ul class="ticks">
+                  <li>pdfplumber text extraction and pattern-matching detection for 21 policy provisions, with geographic identifiers preserved so outputs merge directly with state fiscal and spatial data.</li>
+                  <li>Validation against source documents that caught one variable undercounting by 47 percentage points because of varied statutory language. I fixed it and added a regression suite built from hand-verified cases.</li>
+                  <li>A measured error rate from a 169-municipality hand-verified sample, separating real limits from dollar figures that belong to thresholds, exemptions or penalties.</li>
+                </ul>
+              </section>
+              <p class="case-limit"><span>Research finding:</span> most municipalities adopt the state's gift-acceptance threshold, but a substantial minority set stricter limits. That variation hadn't been documented, and it's now the basis of a planned second paper.</p>
+            </div>
+
+            <div class="case-evidence">
+              <dl class="metrics metrics-grid">
+                <div><dt>655</dt><dd>municipal ethics codes processed</dd></div>
+                <div><dt>21</dt><dd>policy provisions extracted per code</dd></div>
+                <div><dt>169</dt><dd>municipalities hand-verified for a measured error rate</dd></div>
+                <div><dt>47 pts</dt><dd>undercount caught in validation and fixed</dd></div>
+              </dl>
+              <p class="evidence-note">Research code isn't public; the manuscript is in preparation.</p>
+            </div>
+          </div>
+
+          <ol class="flow">
+            <li><span>Corpus</span>655 PDF ethics codes</li>
+            <li><span>Extract</span>pdfplumber text</li>
+            <li><span>Detect</span>pattern matching · 21 provisions</li>
+            <li><span>Classify</span>mandated vs discretionary</li>
+            <li><span>Verify</span>hand-checked sample · regression tests</li>
+          </ol>
+
+          <div class="case-foot">
+            <ul class="stack"><li>Python</li><li>pandas</li><li>pdfplumber</li><li>regex</li><li>Google Cloud Vertex AI</li></ul>
+          </div>
+        </article>
+
+        <!-- Compact cases -->
+        <div class="case-pair">
+          <article class="case case-compact reveal" id="case-anomaly" aria-labelledby="case-anomaly-title">
+            <div class="case-head">
+              <span class="case-no" aria-hidden="true">04</span>
+              <div>
+                <p class="case-kicker">Security ML · Streaming</p>
+                <h3 id="case-anomaly-title" class="case-title">Real-Time Network Anomaly Detection</h3>
+              </div>
+            </div>
+            <p>Integrates the Snort intrusion detection system with unsupervised machine learning to flag anomalous network traffic as it arrives.</p>
+            <ul class="ticks">
+              <li>52 flow-level features (packet lengths, inter-arrival times, TCP flags, window sizes) standardized for scoring.</li>
+              <li>Six trained detectors: Isolation Forest, Local Outlier Factor, One-Class SVM, Elliptic Envelope, Gaussian Mixture and K-Means.</li>
+              <li>A Streamlit dashboard that re-scores live Snort logs on a configurable refresh interval.</li>
+            </ul>
+            <ol class="flow flow-mini">
+              <li><span>Snort</span>live logs</li>
+              <li><span>Features</span>52 flow stats</li>
+              <li><span>Detect</span>6 unsupervised models</li>
+              <li><span>Monitor</span>Streamlit</li>
+            </ol>
+            <div class="case-foot">
+              <ul class="stack"><li>Python</li><li>Snort</li><li>scikit-learn</li><li>Streamlit</li></ul>
+              <a class="link-arrow" href="https://github.com/deepikagottam/Real-Time-Anomaly-Detection" target="_blank" rel="noopener">Repository <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+
+          <article class="case case-compact reveal" id="case-sidechannel" aria-labelledby="case-sidechannel-title">
+            <div class="case-head">
+              <span class="case-no" aria-hidden="true">05</span>
+              <div>
+                <p class="case-kicker">Applied cryptography · Security</p>
+                <h3 id="case-sidechannel-title" class="case-title">Side-Channel Cryptanalysis</h3>
+              </div>
+            </div>
+            <p>Educational simulations of attacks that exploit how cryptography is <em>implemented</em> rather than the math behind it, with the countermeasures that defeat them.</p>
+            <ul class="ticks">
+              <li>Differential power analysis recovering all 16 bytes of an AES key from simulated Hamming-weight power traces via correlation analysis.</li>
+              <li>Simple power analysis on ECC, contrasting vulnerable Double-and-Add with Montgomery Ladder and NAF-based methods.</li>
+              <li>A kleptographic RSA backdoor built on deliberately close primes, plus a Shor's-algorithm demonstration.</li>
+            </ul>
+            <ol class="flow flow-mini">
+              <li><span>Simulate</span>power traces</li>
+              <li><span>Model</span>Hamming weight</li>
+              <li><span>Correlate</span>key hypotheses</li>
+              <li><span>Recover</span>16-byte key</li>
+            </ol>
+            <div class="case-foot">
+              <ul class="stack"><li>Python</li><li>NumPy</li><li>cryptography</li><li>SymPy</li></ul>
+              <a class="link-arrow" href="https://github.com/deepikagottam/Side-Channel-Cryptanalysis" target="_blank" rel="noopener">Repository <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
         </div>
+
+        <!-- Additional engineering work -->
+        <div class="more-work reveal" id="more-work">
+          <h3 class="subhead">More engineering work</h3>
+          <div class="index-list">
+            <article class="index-row" id="proj-traffic">
+              <span class="index-no">06</span>
+              <div class="index-main">
+                <h4>AI-Based Intelligent Traffic Management System</h4>
+                <p>Computer-vision traffic analysis: YOLO-based vehicle detection with OpenCV feeding traffic analysis and intelligent routing, tested in SUMO simulation and surfaced through a traffic monitoring dashboard.</p>
+              </div>
+              <ul class="stack"><li>Python</li><li>YOLO</li><li>OpenCV</li><li>SUMO</li></ul>
+            </article>
+            <article class="index-row" id="proj-rag">
+              <span class="index-no">07</span>
+              <div class="index-main">
+                <h4>Retrieval-Augmented Generation Application</h4>
+                <p>An LLM-based information-retrieval application on a RAG architecture, using FAISS vector search for retrieval and API fallback integration across model providers.</p>
+              </div>
+              <ul class="stack"><li>RAG</li><li>FAISS</li><li>LLM APIs</li></ul>
+            </article>
+            <article class="index-row" id="proj-battleship">
+              <span class="index-no">08</span>
+              <div class="index-main">
+                <h4>Battleship AI</h4>
+                <p>A reinforcement-learning agent that learns to play Battleship using a Double DQN for intelligent decision-making.</p>
+              </div>
+              <ul class="stack"><li>Python</li><li>Double DQN</li><li>Reinforcement learning</li></ul>
+            </article>
+            <article class="index-row" id="proj-malware">
+              <span class="index-no">09</span>
+              <div class="index-main">
+                <h4>Malware Detection Web Application</h4>
+                <p>A security-focused web application that integrates a machine-learning malware classifier.</p>
+              </div>
+              <ul class="stack"><li>Machine learning</li><li>Security</li><li>Web app</li></ul>
+            </article>
+            <article class="index-row" id="proj-loan">
+              <span class="index-no">10</span>
+              <div class="index-main">
+                <h4>Loan Approval Prediction</h4>
+                <p>An ensemble of Logistic Regression, Random Forest and XGBoost for loan-approval prediction, with EDA and class-imbalance handling, deployed as a Flask REST API.</p>
+              </div>
+              <ul class="stack"><li>XGBoost</li><li>scikit-learn</li><li>Flask</li></ul>
+            </article>
+            <article class="index-row" id="proj-inventory">
+              <span class="index-no">11</span>
+              <div class="index-main">
+                <h4>Inventory Management System</h4>
+                <p>A Django web application with CRUD workflows and audit trails that capture timestamped version history for every product change.</p>
+              </div>
+              <ul class="stack"><li>Django</li><li>SQLite</li></ul>
+            </article>
+            <article class="index-row" id="proj-hr">
+              <span class="index-no">12</span>
+              <div class="index-main">
+                <h4>HR Analytics Dashboard</h4>
+                <p>An interactive Power BI dashboard tracking attrition and demographics for 1,233 employees, with DAX KPIs and slicers.</p>
+              </div>
+              <ul class="stack"><li>Power BI</li><li>DAX</li></ul>
+            </article>
+          </div>
+        </div>
+      </div>
     </section>
 
-    <div class="wave-container flip">
-        <svg viewBox="0 0 1440 320" preserveAspectRatio="none">
-            <path fill="#ffffff" fill-opacity="1" d="M0,192L48,208C96,224,192,256,288,245.3C384,235,480,181,576,170.7C672,160,768,192,864,208C960,224,1056,224,1152,213.3C1248,203,1344,181,1392,170.7L1440,160L1440,0L1392,0C1344,0,1248,0,1152,0C1056,0,960,0,864,0C768,0,672,0,576,0C480,0,384,0,288,0C192,0,96,0,48,0L0,0Z"></path>
-        </svg>
-    </div>
+    <!-- ============ EXPERIENCE ============ -->
+    <section class="section section-alt" id="experience" aria-labelledby="experience-title">
+      <div class="wrap">
+        <header class="section-head reveal">
+          <p class="section-index">04 — Experience &amp; Education</p>
+          <h2 id="experience-title" class="section-title">Where the work <em>happened.</em></h2>
+        </header>
 
-    <section id="projects" class="section white-bg">
-        <div class="container reveal">
-            <h2 class="section-title">Selected Projects</h2>
-            <div class="projects-grid featured">
-                <article class="project-card">
-                    <div class="card-bar color-1"></div>
-                    <div class="p-content">
-                        <h3>Cost-Aware LLM Router</h3>
-                        <span class="p-sub">Python · scikit-learn · Streamlit · FinOps</span>
-                        <p class="p-metric"><strong>53.7%</strong> of the bill saved at 95% quality</p>
-                        <p>Routes each LLM query to a cheap or expensive model by predicted quality loss per dollar saved. Evaluated on 36,481 RouterBench prompts against oracle and matched-rate random baselines.</p>
-                        <ul>
-                            <li>Cuts a modeled $393K/yr GPT-4 bill to $182K at a 95% quality floor.</li>
-                            <li>Found why a plain "will the cheap model cope?" classifier barely beat random (16.1% vs 15.3%) and fixed the objective.</li>
-                            <li>Leakage-safe: savings are predicted from the prompt, enforced by a test that corrupts outcome columns.</li>
-                            <li>Reports the limit honestly: on unseen task types it is no better than random.</li>
-                        </ul>
-                        <div class="p-links"><a href="https://github.com/deepikagottam/cost-aware-llm-router" target="_blank" rel="noopener">View on GitHub →</a></div>
-                    </div>
-                </article>
-
-                <article class="project-card">
-                    <div class="card-bar color-2"></div>
-                    <div class="p-content">
-                        <h3>SafeWalk Manhattan</h3>
-                        <span class="p-sub">LightGBM · OSMnx · GeoPandas · Gradio</span>
-                        <p class="p-metric"><strong>88%</strong> of future incidents captured in the top 10% of slots</p>
-                        <p>A time-aware walking route planner that shows the fastest and the safest route side by side, using NYPD complaints, 311 street-light outages and OpenStreetMap businesses.</p>
-                        <ul>
-                            <li>LightGBM (Poisson) predicts incidents per street in four time-of-day slots, blended with a historical-hotspot baseline (8.8× random).</li>
-                            <li>Dijkstra routing with a user-controlled safety slider and plain-language trade-offs.</li>
-                            <li>Designed responsibly: no neighborhood is labeled "dangerous", and reporting bias is called out.</li>
-                        </ul>
-                        <div class="p-links"><a href="https://github.com/deepikagottam/safewalk-manhattan" target="_blank" rel="noopener">View on GitHub →</a></div>
-                    </div>
-                </article>
-
-                <article class="project-card">
-                    <div class="card-bar color-3"></div>
-                    <div class="p-content">
-                        <h3>Real-Time Network Anomaly Detection</h3>
-                        <span class="p-sub">Snort · scikit-learn · Streamlit</span>
-                        <p>Integrates the Snort intrusion detection system with unsupervised machine learning to flag anomalous network traffic as it happens.</p>
-                        <ul>
-                            <li>Compares Isolation Forest, LOF, One-Class SVM, Elliptic Envelope, GMM and K-Means detectors.</li>
-                            <li>Live Streamlit dashboard that scores incoming Snort logs on a configurable refresh interval.</li>
-                        </ul>
-                        <div class="p-links"><a href="https://github.com/deepikagottam/Real-Time-Anomaly-Detection" target="_blank" rel="noopener">View on GitHub →</a></div>
-                    </div>
-                </article>
-
-                <article class="project-card">
-                    <div class="card-bar color-4"></div>
-                    <div class="p-content">
-                        <h3>Side-Channel Cryptanalysis</h3>
-                        <span class="p-sub">Python · Cryptography · Security</span>
-                        <p>Educational simulations of attacks that exploit how cryptography is implemented rather than the math behind it.</p>
-                        <ul>
-                            <li>Differential power analysis recovering all 16 bytes of an AES key from simulated Hamming-weight traces.</li>
-                            <li>Simple power analysis on ECC, contrasting Double-and-Add with Montgomery Ladder.</li>
-                            <li>Kleptographic RSA backdoor and a Shor's-algorithm demo, with countermeasures discussed.</li>
-                        </ul>
-                        <div class="p-links"><a href="https://github.com/deepikagottam/Side-Channel-Cryptanalysis" target="_blank" rel="noopener">View on GitHub →</a></div>
-                    </div>
-                </article>
+        <div class="timeline">
+          <article class="tl-item reveal">
+            <div class="tl-when"><span>Sep 2026 — Present</span><span class="tl-where">Binghamton, NY</span></div>
+            <div class="tl-what">
+              <h3>AI Research Assistant</h3>
+              <p class="tl-org">Binghamton University, State University of New York</p>
+              <ul class="ticks">
+                <li>Built a Python pipeline that extracts 21 policy provisions from 655 municipal ethics codes (pdfplumber + pattern matching), keeping geographic identifiers so outputs merge with state fiscal and spatial datasets.</li>
+                <li>Designed the coding framework from NY General Municipal Law Article 18 and the state Model Code of Ethics, separating mandated provisions from local discretion.</li>
+                <li>Caught a 47-point undercount during validation, fixed it, and built a regression suite from hand-verified cases. Measured the error rate on a 169-municipality sample.</li>
+                <li>Documented previously unrecorded variation in gift-acceptance limits, now the basis of a planned second paper.</li>
+              </ul>
+              <ul class="stack"><li>Python</li><li>pandas</li><li>pdfplumber</li><li>regex</li><li>Vertex AI</li></ul>
             </div>
+          </article>
 
-            <h3 class="subsection-title">More Projects</h3>
-            <div class="projects-grid">
-                <div class="project-card">
-                    <div class="card-bar color-1"></div>
-                    <div class="p-content">
-                        <h3>HR Analytics Dashboard</h3>
-                        <span class="p-sub">Power BI · DAX · Data Viz</span>
-                        <p>Built an interactive dashboard tracking attrition and demographics for 1,233 employees.</p>
-                        <ul>
-                            <li>Used DAX for KPIs like attrition rate (0.16) and avg income (36.92k).</li>
-                            <li>Visualized trends using cards, heatmaps, and pie charts.</li>
-                            <li>Implemented slicers for gender/marital status filtering.</li>
-                        </ul>
-                    </div>
-                </div>
-
-                <div class="project-card">
-                    <div class="card-bar color-2"></div>
-                    <div class="p-content">
-                        <h3>Loan Approval Prediction</h3>
-                        <span class="p-sub">Machine Learning · Flask API</span>
-                        <p>Developed an ensemble model (Logistic Regression, RF, XGBoost) to predict loan approvals.</p>
-                        <ul>
-                            <li>Performed EDA and handled missing values/class imbalance.</li>
-                            <li>Deployed solution as a REST API for real-time assessment.</li>
-                            <li>Analyzed risk factors using Matplotlib & Seaborn.</li>
-                        </ul>
-                    </div>
-                </div>
-
-                <div class="project-card">
-                    <div class="card-bar color-3"></div>
-                    <div class="p-content">
-                        <h3>Inventory Management System</h3>
-                        <span class="p-sub">Django · SQLite · Full Stack</span>
-                        <p>Web-based system with audit trails to track product history and modifications.</p>
-                        <ul>
-                            <li>Implemented audit trails to capture version history with timestamps.</li>
-                            <li>Designed CRUD workflows for adding/updating items.</li>
-                            <li>Ensured collaboration via clear task assignments.</li>
-                        </ul>
-                    </div>
-                </div>
+          <article class="tl-item reveal">
+            <div class="tl-when"><span>Sep 2025 — Dec 2025</span><span class="tl-where">Remote</span></div>
+            <div class="tl-what">
+              <h3>Research Intern</h3>
+              <p class="tl-org">Boundless Impact Research &amp; Analytics</p>
+              <ul class="ticks">
+                <li>Screened and synthesized 1,000+ research sources on the life-cycle environmental impact of conventional vs plant-based protein, using Excel, Python and R.</li>
+                <li>Compared protein sources across five LCA indicators: greenhouse gas emissions, land use, water use, energy consumption and waste.</li>
+                <li>Evaluated data quality, reconciled conflicting evidence across studies, and turned findings into concise summaries for the firm's comparative analysis.</li>
+              </ul>
+              <ul class="stack"><li>Python</li><li>R</li><li>Excel</li><li>Life-cycle assessment</li></ul>
             </div>
+          </article>
+
+          <article class="tl-item tl-edu reveal">
+            <div class="tl-when"><span>Aug 2024 — Dec 2026</span><span class="tl-where">Binghamton, NY</span></div>
+            <div class="tl-what">
+              <h3>M.S. Information Systems, Data Science Track</h3>
+              <p class="tl-org">Binghamton University, State University of New York · Thomas J. Watson College of Engineering</p>
+            </div>
+          </article>
+
+          <article class="tl-item tl-edu reveal">
+            <div class="tl-when"><span>Aug 2024</span><span class="tl-where">Bangalore, India</span></div>
+            <div class="tl-what">
+              <h3>Postgraduate Program in Data Science</h3>
+              <p class="tl-org">Vellore Institute of Technology (VIT) · CGPA 3.36 / 4.00</p>
+              <p class="tl-note">Machine learning, deep learning, big data, data visualization, AI fundamentals.</p>
+            </div>
+          </article>
+
+          <article class="tl-item tl-edu reveal">
+            <div class="tl-when"><span>2020 — 2023</span><span class="tl-where">Bangalore, India</span></div>
+            <div class="tl-what">
+              <h3>Bachelor of Computer Applications (BCA)</h3>
+              <p class="tl-org">Bangalore North University · CGPA 7.29 / 10.0</p>
+              <p class="tl-note">Data structures, DBMS, software engineering, web programming.</p>
+            </div>
+          </article>
         </div>
+
+        <div class="credentials reveal">
+          <div class="cred-col">
+            <h3 class="subhead" id="certifications">Certifications</h3>
+            <ul class="cred-list">
+              <li>
+                <span class="cred-glyph cred-aws" aria-hidden="true">AWS</span>
+                <div>
+                  <p class="cred-name">AWS Certified Solutions Architect – Associate</p>
+                  <p class="cred-meta">Amazon Web Services · Apr 2026 – Apr 2029 · Validation <code>5f2bf08fb1fd4b9b9a45df0e9ea7997c</code></p>
+                  <p class="cred-links"><a href="assets/certificates/aws-solutions-architect-associate.pdf" target="_blank" rel="noopener">Certificate ↗</a><a href="https://aws.amazon.com/verification" target="_blank" rel="noopener">Verify ↗</a></p>
+                </div>
+              </li>
+              <li>
+                <span class="cred-glyph cred-bu" aria-hidden="true">ML</span>
+                <div>
+                  <p class="cred-name">Advanced Machine Learning</p>
+                  <p class="cred-meta">Binghamton University · Watson College of Engineering and Applied Science · Apr 2026</p>
+                  <p class="cred-links"><a href="assets/certificates/binghamton-advanced-machine-learning.pdf" target="_blank" rel="noopener">Certificate ↗</a></p>
+                </div>
+              </li>
+            </ul>
+          </div>
+          <div class="cred-col">
+            <h3 class="subhead" id="leadership">Leadership</h3>
+            <ul class="cred-list">
+              <li>
+                <span class="cred-glyph" aria-hidden="true">◎</span>
+                <div>
+                  <p class="cred-name">International Student Orientation Leader</p>
+                  <p class="cred-meta">Binghamton University · Jan 2025 – Aug 2025</p>
+                  <p class="cred-desc">Guided incoming international students through their transition, and ran engagement activities and orientation logistics.</p>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
     </section>
 
-    <div class="wave-container">
-        <svg viewBox="0 0 1440 320" preserveAspectRatio="none">
-            <path fill="#f8fafc" fill-opacity="1" d="M0,256L48,250.7C96,245,192,235,288,208C384,181,480,139,576,138.7C672,139,768,181,864,208C960,235,1056,245,1152,240C1248,235,1344,213,1392,202.7L1440,192L1440,320L1392,320C1344,320,1248,320,1152,320C1056,320,960,320,864,320C768,320,672,320,576,320C480,320,384,320,288,320C192,320,96,320,48,320L0,320Z"></path>
-        </svg>
-    </div>
+    <!-- ============ LAB ============ -->
+    <section class="section" id="lab" aria-labelledby="lab-title">
+      <div class="wrap">
+        <header class="section-head reveal">
+          <p class="section-index">05 — Engineering Lab</p>
+          <h2 id="lab-title" class="section-title">Live from <em>GitHub.</em></h2>
+          <p class="section-sub" data-lab-status>Fetching public repositories from the GitHub API…</p>
+        </header>
 
-    <section id="leadership" class="section gray-bg">
-        <div class="container reveal">
-            <h2 class="section-title">Leadership</h2>
-            <div class="experience-card centered">
-                <h3>International Student Orientation Leader</h3>
-                <span class="role">Jan 2025 – Aug 2025</span>
-                <p class="description spaced">
-                    Welcomed incoming students and guided them through their transition. 
-                    Fostered teamwork and community by assisting with engagement activities and orientation logistics.
-                </p>
-            </div>
+        <div class="lab reveal">
+          <div class="lab-panel lab-langs">
+            <h3 class="panel-title">Language distribution</h3>
+            <p class="panel-sub" data-lang-basis>Across public repositories</p>
+            <div class="langbar" data-langbar role="img" aria-label="Language distribution"></div>
+            <ul class="lang-legend" data-langlegend></ul>
+          </div>
+
+          <div class="lab-panel lab-repos">
+            <h3 class="panel-title">Repositories</h3>
+            <ul class="repo-list" data-repos></ul>
+          </div>
+
+          <div class="lab-panel lab-contrib">
+            <h3 class="panel-title">Contribution activity</h3>
+            <figure class="contrib" data-contrib>
+              <img src="https://ghchart.rshah.org/7c8cff/deepikagottam" alt="GitHub contribution chart for deepikagottam over the past year" loading="lazy" width="663" height="104">
+            </figure>
+            <p class="panel-sub">Rendered from GitHub's public contribution data. <a class="link-arrow" href="https://github.com/deepikagottam" target="_blank" rel="noopener">Full profile ↗</a></p>
+          </div>
         </div>
+      </div>
     </section>
 
-    <div class="wave-container">
-        <svg viewBox="0 0 1440 320" preserveAspectRatio="none">
-            <path fill="#0f172a" fill-opacity="1" d="M0,160L48,176C96,192,192,224,288,218.7C384,213,480,171,576,144C672,117,768,107,864,128C960,149,1056,203,1152,213.3C1248,224,1344,192,1392,176L1440,160L1440,320L1392,320C1344,320,1248,320,1152,320C1056,320,960,320,864,320C768,320,672,320,576,320C480,320,384,320,288,320C192,320,96,320,48,320L0,320Z"></path>
-        </svg>
-    </div>
+    <!-- ============ CONTACT ============ -->
+    <section class="section contact" id="contact" aria-labelledby="contact-title">
+      <div class="wrap">
+        <p class="section-index reveal">06 — Contact</p>
+        <h2 id="contact-title" class="contact-title reveal">Have a hard problem<br>that needs a <em>working system?</em></h2>
+        <p class="contact-lede reveal">I'm looking for AI, ML, GenAI and software engineering roles where models have to hold up in production. The fastest way to reach me is email.</p>
 
-    <section id="contact" class="section contact-section">
-        <div class="container reveal">
-            <div class="contact-box glass-mode">
-                <h2 class="white-text">Let's Connect</h2>
-                <p class="contact-lead">I am open to internship opportunities in Data Science, Analytics, and ML Engineering.</p>
-                
-                <div class="contact-links">
-                    <a href="mailto:dgottam@binghamton.edu" class="btn btn-primary">dgottam@binghamton.edu</a>
-                    <a href="https://linkedin.com/in/deepika-gottam" target="_blank" rel="noopener" class="btn btn-outline-white">LinkedIn Profile</a>
-                    <a href="https://github.com/deepikagottam" target="_blank" rel="noopener" class="btn btn-outline-white">GitHub</a>
-                    <span class="phone white-text">(607) 343-8056</span>
-                </div>
-            </div>
+        <div class="contact-grid reveal">
+          <div class="contact-card contact-email">
+            <span class="contact-label">Email</span>
+            <a href="mailto:dgottam@binghamton.edu" class="contact-value">dgottam@binghamton.edu</a>
+            <button type="button" class="copy-btn" data-copy="dgottam@binghamton.edu">Copy</button>
+          </div>
+          <a class="contact-card" href="https://linkedin.com/in/deepika-gottam" target="_blank" rel="noopener">
+            <span class="contact-label">LinkedIn</span>
+            <span class="contact-value">in/deepika-gottam <span aria-hidden="true">↗</span></span>
+          </a>
+          <a class="contact-card" href="https://github.com/deepikagottam" target="_blank" rel="noopener">
+            <span class="contact-label">GitHub</span>
+            <span class="contact-value">@deepikagottam <span aria-hidden="true">↗</span></span>
+          </a>
+          <a class="contact-card" href="assets/resume/Deepika_Gottam_Resume.pdf" data-resume hidden download>
+            <span class="contact-label">Resume</span>
+            <span class="contact-value">Download PDF <span aria-hidden="true">↓</span></span>
+          </a>
         </div>
+      </div>
     </section>
+  </main>
 
-    <div class="wave-container">
-        <svg viewBox="0 0 1440 320" preserveAspectRatio="none">
-            <path fill="#ffffff" fill-opacity="1" d="M0,96L48,122.7C96,149,192,203,288,202.7C384,203,480,149,576,144C672,139,768,181,864,186.7C960,192,1056,160,1152,149.3C1248,139,1344,149,1392,154.7L1440,160L1440,320L1392,320C1344,320,1248,320,1152,320C1056,320,960,320,864,320C768,320,672,320,576,320C480,320,384,320,288,320C192,320,96,320,48,320L0,320Z"></path>
-        </svg>
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <p>© <span data-year>2026</span> Deepika Gottam · Binghamton, NY</p>
+      <p class="dim">Hand-built with HTML, CSS and vanilla JavaScript · Hosted on GitHub Pages</p>
+      <a href="#top" class="link-arrow">Back to top <span aria-hidden="true">↑</span></a>
     </div>
+  </footer>
 
-    <footer>
-        <p>© 2026 Deepika Gottam · Binghamton, NY</p>
-    </footer>
-
-    <script src="script.js"></script>
+  <div class="tooltip" role="tooltip" hidden></div>
 </body>
 </html>
